@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Piano Pals — Play &amp; Learn | Official Support &amp; Info</title>
+  <meta name="description" content="Piano Pals is a safe, colorful musical playground for kids and families with 8 instruments, nursery rhyme play-along songs, and fun soundboards." />
+  <style>
+    :root {
+      --bg: #fffaf3;
+      --card: #ffffff;
+      --text: #1f2430;
+      --muted: #5c6475;
+      --pink: #ff4f8b;
+      --blue: #2d8cff;
+      --yellow: #ffb703;
+      --mint: #16b888;
+      --border: #ece7df;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top right, #ffeef5 0%, var(--bg) 45%, #eef7ff 100%);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 32px 16px 56px;
+    }
+    .container { max-width: 860px; margin: 0 auto; }
+    .hero {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 36px 28px;
+      text-align: center;
+      box-shadow: 0 12px 32px rgba(31, 36, 48, 0.06);
+      margin-bottom: 24px;
+    }
+    .badge {
+      display: inline-block;
+      background: #fff3d1;
+      color: #8a5a00;
+      font-weight: 700;
+      font-size: 0.82rem;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-size: clamp(1.9rem, 4vw, 2.6rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
+    }
+    .subtitle {
+      color: var(--muted);
+      max-width: 600px;
+      margin: 0 auto 24px;
+      font-size: 1.05rem;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+    }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      font-weight: 700;
+      padding: 12px 22px;
+      border-radius: 14px;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); opacity: 0.94; }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--pink), #ff7a59);
+      color: #fff;
+    }
+    .btn-secondary {
+      background: #f3f6fb;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 22px;
+      box-shadow: 0 6px 20px rgba(31, 36, 48, 0.04);
+    }
+    .card h2 {
+      font-size: 1.1rem;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .card p, .card li { color: var(--muted); font-size: 0.95rem; }
+    .instruments {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .chip {
+      background: #f8f5ef;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 5px 12px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+    .faq-item { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--border); }
+    .faq-item:first-of-type { margin-top: 8px; padding-top: 0; border-top: none; }
+    .faq-item strong { display: block; margin-bottom: 4px; color: var(--text); }
+    footer {
+      text-align: center;
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    footer a { color: var(--blue); text-decoration: none; font-weight: 600; margin: 0 10px; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="hero">
+      <span class="badge">Kids &amp; Family Music App • iPhone &amp; iPad</span>
+      <h1>🎹 Piano Pals — Play &amp; Learn</h1>
+      <p class="subtitle">
+        A joyful, child-safe musical playground where kids explore real instrument sounds,
+        play along with classic nursery songs, and discover fun animal &amp; vehicle sounds.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://apps.apple.com/in/app/piano-pals-play-learn/id6843039097" target="_blank" rel="noopener">
+          Download on the App Store
+        </a>
+        <a class="btn btn-secondary" href="#support">
+          App Support &amp; FAQ
+        </a>
+      </div>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h2>🎶 8 Musical Instruments</h2>
+        <p>Switch between vibrant, kid-friendly instruments anytime:</p>
+        <div class="instruments">
+          <span class="chip">🎹 Piano</span>
+          <span class="chip">🌈 Xylophone</span>
+          <span class="chip">🐱 Meow Cat</span>
+          <span class="chip">🥁 Drum Kit</span>
+          <span class="chip">🪈 Magic Flute</span>
+          <span class="chip">🎸 Guitar</span>
+          <span class="chip">🎷 Saxophone</span>
+          <span class="chip">🪄 Fairy Harp</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2>⭐ Play-Along &amp; Sound Board</h2>
+        <p>
+          Follow guided rainbow notes in <strong>DO-RE-MI</strong> or <strong>C-D-E</strong> notation,
+          and tap playful animal and vehicle sound cards designed for little hands.
+        </p>
+      </article>
+
+      <article class="card">
+        <h2>🛡️ Built for Kids Safety</h2>
+        <p>
+          All core musical play works offline, and outbound links, reviews, and subscription actions
+          are protected behind a parent-friendly Parental Gate.
+        </p>
+      </article>
+    </section>
+
+    <section id="support" class="card">
+      <h2>💬 Support &amp; Frequently Asked Questions</h2>
+
+      <div class="faq-item">
+        <strong>How do I restore my Piano Pals Pro subscription?</strong>
+        <p>Open the app, tap Settings (or the Pro Crown button), pass the Parental Gate, and tap <em>Restore Purchases</em> using the same Apple ID.</p>
+      </div>
+
+      <div class="faq-item">
+        <strong>How do I manage or cancel my subscription?</strong>
+        <p>Subscriptions are managed directly by Apple. On your iPhone or iPad, open <em>Settings &rarr; Apple ID &rarr; Subscriptions &rarr; Piano Pals</em>.</p>
+      </div>
+
+      <div class="faq-item">
+        <strong>No sound when tapping keys?</strong>
+        <p>Make sure your iPhone/iPad Silent switch is turned off and the media volume is turned up.</p>
+      </div>
+    </section>
+
+    <footer>
+      <p>
+        <a href="https://pianopals-privacy-policy.blogspot.com/2026/12/privacy-policy-for-piano-pals.html" target="_blank" rel="noopener">Privacy Policy</a>
+        &bull;
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Terms of Use (EULA)</a>
+      </p>
+      <p style="margin-top: 10px;">&copy; 2026 Piano Pals. All rights reserved.</p>
+    </footer>
+  </main>
+</body>
+</html>
